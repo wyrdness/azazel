@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-02-13",
+    "last_updated": "2026-05-07",
     "repository": "https://github.com/wyrdness/azazel",
     "maintainers": [
       {
@@ -16,72 +16,135 @@
       "content": "CC-BY-4.0"
     }
   },
+
   "phenomenon": {
     "id": "azazel",
-    "name": "Azazel - The Fallen Angel of the Wilderness",
-    "aliases": [],
+    "name": "Azazel",
+    "aliases": [
+      { "name": "ʿAzāʾzēl", "language": "Hebrew", "meaning": "Hebrew name עֲזָאזֵל; meaning debated (possibly 'rugged cliff', 'the goat that goes away', or proper name of a demon)" },
+      { "name": "Asael", "language": "Hebrew/Aramaic", "region": "Second Temple Judaism", "meaning": "Variant spelling used in some manuscripts of the Book of Enoch" },
+      { "name": "Azaziʿil", "language": "Mandaic", "region": "Mesopotamian Mandaean tradition" },
+      { "name": "Eblis / Iblis (occasionally conflated)", "language": "Arabic", "region": "Islamic tradition" },
+      { "name": "Samael (identification)", "region": "Medieval Jewish exegesis (Nachmanides)" },
+      { "name": "Scapegoat", "language": "English", "meaning": "Tyndale's 1530 translation of 'la-Azazel' as 'escape goat'" }
+    ],
     "category": "DEMON_ANGEL",
-    "subcategory": "(depth psychology)",
+    "subcategory": "Fallen angel / Watcher / scapegoat figure",
     "tags": [
-      "folklore",
-      "mythology"
+      "fallen-angel",
+      "watcher",
+      "scapegoat",
+      "second-temple",
+      "hebrew-bible",
+      "book-of-enoch",
+      "yom-kippur",
+      "demonology"
     ],
     "status": "documented",
     "description": {
-      "summary": "Though Milton doesn't feature Azazel prominently, the fallen angel mythology influenced later occultism.",
-      "full": "Though Milton doesn't feature Azazel prominently, the fallen angel mythology influenced later occultism."
+      "summary": "A figure that appears in Leviticus 16 as the destination of the Yom Kippur scapegoat and develops, in Second Temple Jewish literature (especially the Book of Enoch and the Apocalypse of Abraham), into a chief fallen angel who teaches forbidden knowledge to humanity.",
+      "full": "Azazel (Hebrew: עֲזָאזֵל, ʿĂzāʾzēl) is a figure whose meaning has shifted across the long history of Jewish, Christian, and Islamic religious literature. In the Hebrew Bible the name appears only in Leviticus 16, where one of two goats on the Day of Atonement is sent 'la-Azazel' (for/to Azazel) into the wilderness, bearing the iniquities of Israel. Whether 'Azazel' here denotes a place (a rugged cliff), a fate ('absolute removal'), or a desert demon has been debated since antiquity. By the Second Temple period, Jewish apocalyptic literature recast Azazel as a personal supernatural agent. In the Book of the Watchers (1 Enoch chs. 6–11, c. 3rd–2nd century BCE), Azazel/Asael is a chief among the Watchers who descend to earth, take human wives, and corrupt humanity by teaching metallurgy, weaponry, and cosmetics. The Apocalypse of Abraham (1st–2nd century CE) further develops him as a competitor with God, depicted as an unclean bird. In rabbinic and medieval Jewish tradition Azazel is variously a place, a personification of evil, or — for Nachmanides (1194–1270) — identified with Samael. Christian writers from Origen onward associated him with Satan or the demonic powers; in Islamic tradition the name appears in extra-Qur'anic narratives related to fallen angels. In modern Western occultism (e.g. the works of Aleister Crowley and Anton LaVey) Azazel is treated as one of the named princely demons, an interpretation that derives from medieval and early-modern grimoire traditions rather than directly from the biblical text."
     },
     "etymology": {
-      "origin": "Unknown",
-      "meaning": "To be documented",
-      "first_use": "Unknown"
+      "origin": "Hebrew עֲזָאזֵל (ʿĂzāʾzēl), of disputed derivation. Proposed analyses include (1) a contraction of ʿēz (goat) + ʾāzal (to go away) — 'the goat that departs'; (2) a place name meaning 'rugged cliff' or 'desolate place'; (3) a proper name of a desert demon; (4) Wilhelm Gesenius's 'the averter'.",
+      "meaning": "Literal sense uncertain. In its earliest biblical usage it functions as the destination/recipient of the scapegoat; in Second Temple literature it becomes a personal name for a fallen angel.",
+      "first_use": "Leviticus 16 (Hebrew Bible / Torah; redaction commonly dated to the 6th–5th centuries BCE). First named as a fallen angelic figure in 1 Enoch (Book of the Watchers), c. 3rd–2nd century BCE."
     }
   },
+
   "classification": {
     "taxonomy": {
       "category": "DEMON_ANGEL",
-      "type": "(depth psychology)",
-      "subtype": "Unknown",
-      "variant": "Unknown"
+      "type": "Fallen angel / Watcher",
+      "subtype": "Chief of the fallen Watchers (1 Enoch); demonic recipient of the scapegoat (Leviticus 16)",
+      "variant": "Hebrew Bible / Second Temple / Rabbinic / Christian / Islamic / Western occult"
     },
-    "related_phenomena": []
+    "related_phenomena": [
+      { "id": "samael", "name": "Samael", "relationship": "related", "description": "Angel of death and chief Satan-figure in rabbinic literature; identified with Azazel by Nachmanides." },
+      { "id": "satan", "name": "Satan", "relationship": "related", "description": "Christian tradition (e.g. Origen) associates Azazel with Satan or the demonic host." },
+      { "id": "lucifer", "name": "Lucifer", "relationship": "similar", "description": "Distinct biblical/poetic figure; later Christian demonology sometimes groups Azazel with Lucifer as a fallen archangel." },
+      { "id": "watchers", "name": "Watchers (Grigori)", "relationship": "superset", "description": "Class of fallen angels in 1 Enoch of which Azazel/Asael is a leader." },
+      { "id": "iblis", "name": "Iblis", "relationship": "counterpart", "description": "Islamic chief of the jinn / fallen angel; sometimes conflated with Azazel in extra-Qurʾanic literature." }
+    ]
   },
+
   "characteristics": {
     "physical": {
-      "features": [],
-      "morphology": "See README.md for detailed physical description"
+      "features": [
+        { "feature": "Bird of prey form", "description": "In the Apocalypse of Abraham (ch. 13), Azazel descends as an unclean bird that tries to disrupt Abraham's covenant sacrifice.", "frequency": "occasional" },
+        { "feature": "Serpent / dragon imagery", "description": "Apocalypse of Abraham 23 describes him with the body of a dragon and human face/hands/feet.", "frequency": "occasional" },
+        { "feature": "Fiery / glorious appearance", "description": "Later occult and grimoire traditions describe Azazel as a princely, fiery angelic being.", "frequency": "occasional" }
+      ],
+      "morphology": "Azazel has no single canonical form: a goat-destination in Leviticus 16, an angelic Watcher in 1 Enoch, an unclean bird and serpentine being in the Apocalypse of Abraham, and a princely demon in later Christian and occult demonology."
     },
-    "abilities": [],
+    "abilities": [
+      { "ability": "Teaching forbidden knowledge", "description": "1 Enoch 8 attributes to Azazel the teaching of swords, knives, shields, breastplates, metallurgy, ornaments, and cosmetics — leading humanity into violence and vanity.", "frequency": "always", "evidence_level": "folklore" },
+      { "ability": "Bearer of sins", "description": "In Leviticus 16 the scapegoat 'for Azazel' carries the iniquities of Israel into the wilderness, an act of ritual purgation.", "frequency": "always", "evidence_level": "documented" },
+      { "ability": "Tempter / accuser", "description": "The Apocalypse of Abraham casts Azazel as a competitor for divine glory and a tempter of humanity.", "frequency": "common", "evidence_level": "folklore" },
+      { "ability": "Imprisonment until judgment", "description": "1 Enoch 10 narrates Azazel being bound by the archangel Raphael and cast into a hole in the desert (Dudael) until the great judgment.", "frequency": "always", "evidence_level": "folklore" }
+    ],
     "behavior": {
       "activity_period": "unknown",
-      "disposition": "unknown",
-      "habitat_preference": []
+      "disposition": "aggressive",
+      "social_structure": "variable",
+      "habitat_preference": ["wilderness", "desert", "the pit (Dudael)", "the heavens (prior to the fall)"],
+      "patterns": [
+        "Associated with desolate, marginal places — wilderness and pit",
+        "Acts as ringleader among the fallen angels in 1 Enoch",
+        "In the Apocalypse of Abraham, opposes the righteous and competes with God"
+      ]
     }
   },
+
   "distribution": {
     "range": {
-      "description": "Unknown",
-      "continents": [],
-      "countries": [],
-      "regions": []
+      "description": "Azazel is a textual / theological figure rather than a geographically reported entity. The relevant literary traditions originate in the ancient Near East (the Levant and Mesopotamia), especially in Second Temple Judaism; the figure is then transmitted through Jewish, Christian, and Islamic literatures across the wider Mediterranean and Middle East, and into modern Western occultism.",
+      "continents": ["Asia", "Europe", "Africa"],
+      "countries": ["Israel/Palestine (historical Judea)", "Egypt", "Ethiopia (transmission of 1 Enoch in Ge'ez)", "Iraq (Mandaean tradition)"],
+      "regions": [
+        "Ancient Israel and Judah",
+        "Hellenistic Levant",
+        "Roman-era Judaea",
+        "Mesopotamia (Mandaean communities)",
+        "Christian Mediterranean",
+        "Medieval Islamic world"
+      ]
     },
     "hotspots": [],
     "temporal": {
       "first_recorded": {
-        "date": "Unknown",
+        "date": "c. 6th-5th century BCE",
         "circa": true,
-        "source": "Traditional folklore"
-      }
+        "source": "Leviticus 16 (Priestly source of the Pentateuch)"
+      },
+      "peak_activity_periods": [
+        { "period": "3rd-2nd century BCE", "description": "Composition of 1 Enoch's Book of the Watchers, in which Azazel/Asael becomes a chief fallen angel." },
+        { "period": "1st-2nd century CE", "description": "Apocalypse of Abraham further develops Azazel as a competing supernatural figure." },
+        { "period": "12th-13th century CE", "description": "Medieval Jewish exegetes (notably Nachmanides) revisit Azazel and his identification with Samael." },
+        { "period": "16th-19th century CE", "description": "Christian demonology and grimoire traditions integrate Azazel into demon hierarchies." }
+      ],
+      "seasonal_patterns": "Liturgically associated with Yom Kippur (10 Tishrei) in the Hebrew calendar, when the ritual of Leviticus 16 is commemorated."
     }
   },
+
   "history": {
     "origins": {
-      "cultural_roots": "Unknown",
-      "earliest_accounts": "See README.md for historical details",
-      "folklore_connections": "Unknown"
+      "cultural_roots": "Ancient Israelite priestly ritual and Second Temple Jewish apocalyptic literature. The biblical scapegoat ritual has been compared by scholars (e.g. Bernard Levine, David Wright) to Hittite and other ancient Near Eastern elimination rites in which sins or pollution are loaded onto an animal and driven away.",
+      "earliest_accounts": "Leviticus 16 (Hebrew Bible). The Mishnah tractate Yoma (c. 200 CE) preserves Second Temple-era practice in which the scapegoat was led to a cliff and pushed to its death.",
+      "folklore_connections": "Connected to the broader ancient Near Eastern tradition of elimination rites, to the Watcher / fallen angel mythology, and to Christian and Islamic demonology of the named princely demons."
     },
-    "timeline": []
+    "timeline": [
+      { "date": "c. 6th-5th century BCE", "event": "The Priestly source of Leviticus 16 is composed/redacted, prescribing the Yom Kippur ritual of two goats — one 'for YHWH' and one 'for Azazel'.", "significance": "Earliest occurrence of the name in the Hebrew Bible.", "source": "Leviticus 16:8-10, 26 (Hebrew Bible)" },
+      { "date": "c. 3rd-2nd century BCE", "event": "1 Enoch (Book of the Watchers) develops Azazel/Asael as chief Watcher who teaches humans forbidden arts and is bound in the desert until the judgment.", "significance": "First identification of Azazel as a personal angelic being.", "source": "1 Enoch 6-11" },
+      { "date": "1st-2nd century CE", "event": "Apocalypse of Abraham depicts Azazel as a fallen being and unclean bird.", "significance": "Further angelic / demonic personification.", "source": "Apocalypse of Abraham 13, 23" },
+      { "date": "c. 200 CE", "event": "Mishnah Yoma 6 codifies the rabbinic memory of the Yom Kippur scapegoat rite.", "significance": "Talmudic preservation of Temple-era practice.", "source": "Mishnah, tractate Yoma" },
+      { "date": "c. 248 CE", "event": "Origen, in Contra Celsum 6.43, discusses Azazel and associates him with the demonic.", "significance": "Christian patristic engagement.", "source": "Origen, Contra Celsum" },
+      { "date": "1530", "event": "William Tyndale translates 'la-Azazel' as 'escape-goat' in his English Pentateuch, coining 'scapegoat'.", "significance": "Origin of the English word 'scapegoat'.", "source": "Tyndale Pentateuch (1530)" },
+      { "date": "13th century CE", "event": "Nachmanides (Ramban) explicitly identifies Azazel with Samael in his Torah commentary on Leviticus 16.", "significance": "Anchor of the medieval Jewish demonological reading.", "source": "Nachmanides, Commentary on Leviticus 16:8" }
+    ],
+    "modern_era": "Modern biblical scholarship (e.g. Jacob Milgrom, Bernard Levine) treats Leviticus 16 as a ritual using a non-personified place/destination, while specialist Second Temple scholars (e.g. Andrei Orlov, Daniel C. Olson) trace the personification of Azazel through 1 Enoch and the Apocalypse of Abraham. In popular culture and Western esotericism, Azazel reappears as a named princely demon in works by John Milton (Paradise Lost, 1667 — Azazel as Satan's standard-bearer), in 19th-20th-century occultism, and in contemporary fiction, film, and television."
   },
+
   "sightings": {
     "statistics": {
       "total_documented": 0,
@@ -92,35 +155,134 @@
     "notable": [],
     "database_path": "./sightings/"
   },
+
   "evidence": {
     "physical": [],
     "photographic": [],
     "video": [],
     "audio": [],
-    "trace": []
+    "trace": [],
+    "documentary": [
+      {
+        "id": "azazel-evidence-leviticus-16",
+        "type": "scriptural text",
+        "name": "Leviticus 16 (Hebrew Bible)",
+        "description": "Priestly legislation prescribing the Yom Kippur ritual of two goats, one 'for YHWH' and one 'for Azazel'. The earliest occurrence of the name.",
+        "status": "verified",
+        "analysis": "Universally treated as the foundational text. Whether 'Azazel' is a place, a fate, or a personal demon is a longstanding scholarly debate.",
+        "source": "Hebrew Bible, Leviticus 16:8-10, 26"
+      },
+      {
+        "id": "azazel-evidence-1-enoch",
+        "type": "apocryphal text",
+        "name": "1 Enoch (Book of the Watchers)",
+        "description": "Second Temple Jewish apocalypse that recasts Azazel/Asael as a chief Watcher who teaches humanity forbidden arts and is bound in the desert by Raphael.",
+        "status": "verified",
+        "analysis": "Preserved in full only in Ge'ez (Ethiopic); Aramaic fragments at Qumran (4Q201–202) confirm the antiquity of the Azazel material.",
+        "source": "1 Enoch 6-11; Qumran Aramaic Enoch fragments"
+      },
+      {
+        "id": "azazel-evidence-apoc-abraham",
+        "type": "apocryphal text",
+        "name": "Apocalypse of Abraham",
+        "description": "1st-2nd century CE Jewish apocalypse in which Azazel appears as an unclean bird and competitor with God during Abraham's covenant.",
+        "status": "verified",
+        "analysis": "Preserved in Old Slavonic; central to modern scholarship on Azazel as a developed demonic figure (Orlov, 2011).",
+        "source": "Apocalypse of Abraham 13, 23"
+      }
+    ]
   },
+
   "theories": {
-    "paranormal": [],
+    "paranormal": [
+      {
+        "name": "Personal demonic / angelic being",
+        "description": "Azazel is a real spiritual entity — a chief fallen angel or prince of demons — as portrayed in 1 Enoch, the Apocalypse of Abraham, medieval Jewish demonology, and Western occultism.",
+        "proponents": ["Authors of 1 Enoch (Book of the Watchers)", "Author(s) of Apocalypse of Abraham", "Nachmanides (medieval Jewish commentary)", "Western occult / grimoire authors"],
+        "evidence_cited": ["1 Enoch 6-11", "Apocalypse of Abraham 13, 23", "Nachmanides on Leviticus 16:8"]
+      }
+    ],
     "scientific": [],
-    "skeptical": []
+    "skeptical": [
+      {
+        "name": "Place / desolate location reading",
+        "description": "Reads 'Azazel' in Leviticus 16 as a geographic destination — a rugged cliff or desert place — rather than as a personified being.",
+        "proponents": ["Maimonides (12th century)", "Jacob Milgrom (modern Leviticus scholarship)"],
+        "evidence_cited": ["Parallel construction with 'for the Lord' / 'for Azazel' permits a place reading", "Mishnah Yoma 6 describes the goat being led to a specific cliff"]
+      },
+      {
+        "name": "Ritual elimination rite",
+        "description": "The Leviticus ritual is a structurally well-attested ancient Near Eastern elimination rite (paralleled in Hittite and Mesopotamian texts). 'Azazel' is the destination/fate, not a supernatural being.",
+        "proponents": ["David P. Wright", "Bernard A. Levine"],
+        "evidence_cited": ["Hittite scapegoat parallels", "Comparative ritual studies"]
+      },
+      {
+        "name": "Etymological abstraction",
+        "description": "The word is a contraction meaning 'the goat that goes away' (ʿez + ʾazal), giving rise to 'scapegoat' (Tyndale 1530).",
+        "proponents": ["William Tyndale", "Some traditional Christian translators"],
+        "evidence_cited": ["Tyndale 1530 Pentateuch", "Some early rabbinic readings"]
+      }
+    ]
   },
+
   "cultural": {
     "folklore": {
-      "traditions": [],
-      "stories": [],
-      "beliefs": "See README.md for cultural context"
+      "traditions": [
+        "Jewish: Yom Kippur scapegoat ritual (Leviticus 16; Mishnah Yoma)",
+        "Second Temple Jewish apocalyptic Watcher tradition (1 Enoch)",
+        "Christian patristic and medieval demonology",
+        "Islamic post-Qur'anic narratives of fallen angels",
+        "Mandaean religious literature (Azaziʿil)"
+      ],
+      "stories": [
+        "1 Enoch 6-11: Azazel/Asael leads the Watchers in corrupting humanity and is bound by Raphael",
+        "Apocalypse of Abraham 13, 23: Azazel as unclean bird and serpentine adversary",
+        "Mishnah Yoma 6: the Yom Kippur scapegoat is led to a cliff and pushed off"
+      ],
+      "beliefs": "Across these traditions Azazel functions as a marker of moral and ritual pollution, a fallen-angel figure responsible for corrupting human knowledge, or — in the Levitical ritual itself — as the destination to which sin is symbolically removed."
     },
     "popular_culture": {
-      "literature": [],
-      "film_tv": [],
-      "games": [],
-      "other": []
+      "literature": [
+        "John Milton, Paradise Lost (1667) — Azazel as Satan's standard-bearer",
+        "Andrei A. Orlov, Dark Mirrors: Azazel and Satanael in Early Jewish Demonology (SUNY Press, 2011)",
+        "Bernard J. Bamberger, Fallen Angels (Jewish Publication Society, 1952)"
+      ],
+      "film_tv": [
+        "Fallen (1998 film) — antagonist named Azazel, a body-jumping demon",
+        "Supernatural (TV series, 2005–2020) — Azazel as a 'Yellow-Eyed Demon'",
+        "X-Men: First Class (2011) — Marvel mutant villain named Azazel"
+      ],
+      "games": [
+        "Persona / Megami Tensei series — Azazel appears as a recurring demon",
+        "Binding of Isaac — character/boss named Azazel"
+      ],
+      "other": [
+        "Common reference in modern Western esotericism and grimoire traditions"
+      ]
     }
   },
+
   "research": {
-    "researchers": [],
+    "researchers": [
+      { "name": "Andrei A. Orlov", "affiliation": "Marquette University (theology)", "contribution": "Major modern scholarly synthesis of Azazel in Second Temple Judaism (Dark Mirrors, 2011; The Atoning Dyad, 2015).", "period": "2000s-present" },
+      { "name": "Jacob Milgrom", "affiliation": "UC Berkeley (Hebrew Bible)", "contribution": "Anchor reference for Leviticus 16 in the Anchor Bible commentary; argues 'Azazel' is a non-personified destination in the priestly source.", "period": "1970s-2000s" },
+      { "name": "Daniel C. Olson", "affiliation": "Independent scholar (1 Enoch)", "contribution": "Critical translation and commentary on 1 Enoch.", "period": "2000s-present" },
+      { "name": "Bernard J. Bamberger", "affiliation": "Jewish Publication Society", "contribution": "Fallen Angels (1952), classic synthesis of fallen-angel mythology including Azazel.", "period": "1950s" }
+    ],
     "organizations": [],
-    "ongoing_studies": "None documented"
+    "ongoing_studies": "Ongoing research in the Society of Biblical Literature and Enoch Seminar communities focuses on the relationship between Leviticus 16, 1 Enoch, the Apocalypse of Abraham, and later rabbinic and Christian uses of the figure."
   },
-  "sources": []
+
+  "sources": [
+    { "id": "leviticus-16", "type": "book", "title": "Hebrew Bible — Leviticus 16", "publication": "Hebrew Bible / Tanakh", "date": "c. 6th-5th century BCE" },
+    { "id": "1-enoch", "type": "book", "title": "1 Enoch (Book of the Watchers, chs. 1-36)", "publication": "Second Temple Jewish apocalyptic literature", "date": "c. 3rd-2nd century BCE" },
+    { "id": "apocalypse-abraham", "type": "book", "title": "Apocalypse of Abraham", "publication": "Old Slavonic apocalyptic literature", "date": "c. 1st-2nd century CE" },
+    { "id": "mishnah-yoma", "type": "book", "title": "Mishnah, tractate Yoma", "publication": "Rabbinic literature", "date": "c. 200 CE" },
+    { "id": "orlov-2011", "type": "book", "title": "Dark Mirrors: Azazel and Satanael in Early Jewish Demonology", "authors": ["Andrei A. Orlov"], "publication": "SUNY Press", "date": "2011", "isbn": "978-1438439518" },
+    { "id": "milgrom-1991", "type": "book", "title": "Leviticus 1-16: A New Translation with Introduction and Commentary (Anchor Bible)", "authors": ["Jacob Milgrom"], "publication": "Doubleday", "date": "1991", "isbn": "978-0300139402" },
+    { "id": "bamberger-1952", "type": "book", "title": "Fallen Angels: Soldiers of Satan's Realm", "authors": ["Bernard J. Bamberger"], "publication": "Jewish Publication Society", "date": "1952" },
+    { "id": "wikipedia-azazel", "type": "website", "title": "Azazel — Wikipedia", "url": "https://en.wikipedia.org/wiki/Azazel", "accessed": "2026-05-07" },
+    { "id": "thetorah-azazel", "type": "website", "title": "Is Azazel a Goat, Place, Demon, or Deity?", "publication": "TheTorah.com", "url": "https://www.thetorah.com/article/is-azazel-a-goat-place-demon-or-deity", "accessed": "2026-05-07" },
+    { "id": "marquette-orlov-azazel", "type": "website", "title": "Azazel as the Celestial Scapegoat", "authors": ["Andrei A. Orlov"], "url": "https://www.marquette.edu/maqom/azazelscapegoat.html", "accessed": "2026-05-07" }
+  ]
 }
